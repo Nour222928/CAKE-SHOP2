@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+.n1{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    background: #f0eeee;
+   
+}
+.n1 ul{
+    display: flex;      
+    gap: 20px;          
+    list-style: none; 
+}
+.n1 a{
+    color: rgb(97, 4, 4);
+    
+}
+.cake{
+    background-image: url(photo/download\ \(15\).jpeg);
+    background-size: cover ;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: rgb(248, 240, 240);
+    text-shadow: 0 0 10px #6b0c0c;
+}
+
+.about{
+    display: flex;
+    gap: 40px;
+    padding: 60px;
+    align-items: center;
+    background: #3b0101e3;
+}
+.about img{
+    width: 300px;
+    border-radius: 10px;
+}
+.cakes{
+    text-align: center;
+    padding: 10px 20px;
+    background: #3b0101e3;
+}
+
+.images{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 30px;
+    
+}
+.images img{
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+footer{
+    background: #3b0101e3;
+    color: rgb(7, 1, 1);
+    text-align: center;
+    padding: 15px;
+}
+html {
+  scroll-behavior: smooth;
+}
